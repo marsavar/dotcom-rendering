@@ -143,7 +143,7 @@
 		"semver": "7.5.4",
 		"source-map": "0.7.4",
 		"storybook": "10.2.13",
-		"stylelint": "16.5.0",
+		"stylelint": "16.26.1",
 		"stylelint-config-recommended": "14.0.0",
 		"swc-loader": "0.2.6",
 		"swr": "1.3.0",
