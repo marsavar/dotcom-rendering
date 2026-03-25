@@ -19,6 +19,17 @@ const disclaimerLeftColStyles = css`
 	line-height: 1.15;
 	padding-top: ${space[1]}px;
 	padding-bottom: ${space[1]}px;
+	a {
+		color: ${themePalette('--affiliate-disclaimer-text')};
+		transition: border-color 0.15s ease-out;
+		border-bottom: 1px solid ${palette.neutral[46]};
+		text-decoration: none;
+	}
+	a:hover {
+		border-bottom: 1px solid
+			${themePalette('--affiliate-disclaimer-text-hover')};
+		text-decoration: none;
+	}
 `;
 
 const galleryDisclaimerStyles = css`
@@ -62,6 +73,17 @@ const disclaimerInlineStyles = css`
 	padding-right: 5px;
 	padding-left: 5px;
 	padding-bottom: ${space[3]}px;
+	a {
+		color: ${themePalette('--affiliate-disclaimer-text')};
+		transition: border-color 0.15s ease-out;
+		border-bottom: 1px solid ${palette.neutral[46]};
+		text-decoration: none;
+	}
+	a:hover {
+		border-bottom: 1px solid
+			${themePalette('--affiliate-disclaimer-text-hover')};
+		text-decoration: none;
+	}
 `;
 
 const DisclaimerText = () => (
